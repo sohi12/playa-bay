@@ -1,5 +1,5 @@
-import { Instagram, Mail, MapPin } from 'lucide-react';
-import logo from '../../assets/beach (2).jpeg';
+import { Instagram, Mail, MapPin } from "lucide-react";
+import logo from "../../assets/beach (2).jpeg";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -8,7 +8,10 @@ export default function Footer() {
     <footer className="bg-coffee-roast px-4 py-12 text-coffee-cream">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div>
-          <a href="#hero" className="flex items-center gap-3 font-display text-2xl font-bold text-coffee-porcelain">
+          <a
+            href="#hero"
+            className="flex items-center gap-3 font-display text-2xl font-bold text-coffee-porcelain"
+          >
             <span className="grid h-11 w-11 overflow-hidden rounded-full bg-coffee-caramel ring-2 ring-coffee-caramel/40">
               <img
                 src={logo}
@@ -21,14 +24,27 @@ export default function Footer() {
             PLAYA.BAY
           </a>
           <p className="mt-3 max-w-md leading-7 text-coffee-cream/70">
-            Handcrafted coffee, seaside tables, and sunset moments in Alexandria.
+            Handcrafted coffee, seaside tables, and sunset moments in
+            Alexandria.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
           {[
-            { icon: Instagram, label: 'Instagram', href: 'https://instagram.com/playabay' },
-            { icon: Mail, label: 'Email', href: 'mailto:reservations@playabay.example' },
-            { icon: MapPin, label: 'Map', href: 'https://maps.google.com/?q=Playa+Bay+Alexandria+Egypt' },
+            {
+              icon: Instagram,
+              label: "Instagram",
+              href: "https://www.instagram.com/playa.bay?igsh=MWtrYW96ZDFjM3U0cw==",
+            },
+            {
+              icon: Mail,
+              label: "Email",
+              href: "mailto:reservations@playabay.example",
+            },
+            {
+              icon: MapPin,
+              label: "Map",
+              href: "https://maps.app.goo.gl/VJHZtXWcaepNs3dq6?g_st=ic",
+            },
           ].map(({ icon: Icon, label, href }) => (
             <a
               key={label}
